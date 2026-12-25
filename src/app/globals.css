@@ -1,0 +1,24 @@
+@layer theme, base, antd, components, utilities;
+
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter);
+}
+
+@media print {
+  .ant-layout-sider,
+  .ant-layout-header,
+  [data-print-hidden] {
+    display: none !important;
+  }
+
+  main {
+    max-width: none !important;
+    padding: 0 !important;
+  }
+
+  .ant-card {
+    break-inside: avoid;
+  }
+}
